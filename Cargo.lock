@@ -114,7 +114,7 @@ dependencies = [
 [[package]]
 name = "rubyfmt"
 version = "0.14.1"
-source = "git+https://github.com/fables-tales/rubyfmt?rev=2783e27517ee47f772c9fdd759d35cc471c59a06#2783e27517ee47f772c9fdd759d35cc471c59a06"
+source = "git+https://github.com/fables-tales/rubyfmt?rev=388d6e9de1739e3c237fc1ecaee15f3c8be8a0da#388d6e9de1739e3c237fc1ecaee15f3c8be8a0da"
 dependencies = [
  "log",
  "ruby-prism",
