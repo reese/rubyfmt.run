@@ -7,7 +7,7 @@ edition = "2024"
 crate-type = ["staticlib"]
 
 [dependencies]
-rubyfmt = { git = "https://github.com/fables-tales/rubyfmt", rev = "973f633e31bf69bdbe6988f7ebacee433e20ec11", default-features = false }
+rubyfmt = { git = "https://github.com/fables-tales/rubyfmt", rev = "dd2ba76ac65883a823a09137732cea5ed77f3b55", default-features = false }
 
 [profile.release]
 opt-level = 'z'
