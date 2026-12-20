@@ -16,7 +16,7 @@
     "codemirror": "^6.0.1"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.0",
     "vite": "^8.4.4",
     "vite-plugin-static-copy": "^4.1.1"
   }
