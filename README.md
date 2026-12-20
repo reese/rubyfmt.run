@@ -1,6 +1,6 @@
 # [rubyfmt.run](https://rubyfmt.run)
 
-A web-based playground that runs [rubyfmt](https://github.com/fables-tales/rubyfmt) via WebAssembly in the browser.
+A web-based playground that runs [rubyfmt](https://forge.external.talenet.org/fable/rubyfmt) via WebAssembly in the browser.
 
 ## Prerequisites
 

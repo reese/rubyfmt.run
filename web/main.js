@@ -101,7 +101,7 @@ function handleFileIssue(ev) {
   const errorText = hasError ? errorDisplay.textContent : "";
 
   const commitLine = versionInfo
-    ? `**Commit:** [\`${versionInfo.shortCommit}\`](https://github.com/fables-tales/rubyfmt/commit/${versionInfo.commit})\n\n`
+    ? `**Commit:** [\`${versionInfo.shortCommit}\`](https://forge.external.talenet.org/fable/rubyfmt/${versionInfo.commit})\n\n`
     : "";
 
   const template = `${commitLine}#### Input
@@ -129,7 +129,7 @@ ${hasError ? `\n#### Error\n\n\`\`\`\n${errorText}\n\`\`\`` : ""}
 `;
 
   const body = encodeURIComponent(template);
-  const issueUrl = `https://github.com/fables-tales/rubyfmt/issues/new?body=${body}&template=bug-report.md`;
+  const issueUrl = `https://forge.external.talenet.org/fable/rubyfmt/issues/new?body=${body}&template=bug-report.md`;
   window.open(issueUrl, "_blank");
 }
 
@@ -138,8 +138,8 @@ async function loadVersionInfo() {
     const response = await fetch("version.json");
     versionInfo = await response.json();
     const versionEl = document.getElementById("version-info");
-    const releaseUrl = `https://github.com/fables-tales/rubyfmt/releases/tag/v${versionInfo.version}`;
-    const commitUrl = `https://github.com/fables-tales/rubyfmt/commit/${versionInfo.commit}`;
+    const releaseUrl = `https://forge.external.talenet.org/fable/rubyfmt/releases/tag/v${versionInfo.version}`;
+    const commitUrl = `https://forge.external.talenet.org/fable/rubyfmt/commit/${versionInfo.commit}`;
     versionEl.innerHTML = `<a href="${releaseUrl}" target="_blank" rel="noopener">v${versionInfo.version}</a> @ <a href="${commitUrl}" target="_blank" rel="noopener">${versionInfo.shortCommit}</a>`;
   } catch (e) {
     console.warn("Could not load version info:", e);
